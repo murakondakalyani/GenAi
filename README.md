@@ -1,145 +1,146 @@
-📘 Keyword Extraction System – Researcher’s Assistant
+📘 Researcher's Assistant – AI-Powered Text Analysis Tool
+📌 Overview
 
-A Streamlit-based NLP application that extracts keywords, generates summaries, and visualizes word clouds from any text document.
-Built using Python, Streamlit, Summa NLP, WordCloud, and Matplotlib.
+Researcher's Assistant is a Generative AI-powered NLP application that helps users quickly analyze large text documents by extracting important keywords, generating concise summaries, and visualizing key themes through word clouds.
+
+The application is built using Python, Streamlit, and Natural Language Processing (NLP) techniques based on the TextRank algorithm.
+
+This tool is especially useful for researchers, students, journalists, content writers, and business analysts who need to understand lengthy documents efficiently.
 
 🚀 Features
 🔑 Keyword Extraction
-
-Uses the TextRank algorithm (Summa library) to extract the most important words and keyphrases.
-
-📄 Text Summarization
-
-Generates an extractive summary by identifying the highest-ranked sentences.
-
+Extracts important keywords and key phrases from text.
+Uses the TextRank algorithm from the Summa NLP library.
+Helps identify the main concepts of a document instantly.
+📄 Automatic Text Summarization
+Generates concise summaries from long text documents.
+Extracts the most relevant sentences while preserving context.
+Saves time when reviewing large reports or research papers.
 ☁️ Word Cloud Visualization
+Creates an interactive word cloud based on word frequency.
+Provides a visual representation of dominant themes and topics.
+📤 Multiple Input Methods
+Upload .txt files directly.
+Paste text manually into the application.
+📥 Download Results
 
-Creates a word cloud based on word frequency distribution.
+Users can download:
 
-📤 Input Options
-
-Upload a .txt file
-
-Or paste text manually into the interface
-
-📥 Download Support
-
-Download:
-
-Extracted keywords
-
-Generated summary
-
-🗂️ Project Workflow
-
-User uploads/pastes text
-
-System preprocesses text
-
-TextRank extracts keywords
-
-Summary is generated
-
-Word cloud is displayed
-
-Results are available for download
-
+Extracted Keywords
+Generated Summaries
+🏗️ System Architecture
+User Input
+     │
+     ▼
+Text Preprocessing
+     │
+     ▼
+ ┌───────────────┐
+ │ TextRank NLP  │
+ └───────────────┘
+     │
+ ┌───┴───────────┐
+ ▼               ▼
+Keywords      Summary
+     │
+     ▼
+Word Cloud Visualization
+     │
+     ▼
+ Download Results
 🛠️ Technologies Used
-
-Python
-
-Streamlit (Frontend UI)
-
-Summa NLP (TextRank algorithm)
-
-WordCloud
-
-Matplotlib
-
-📦 Installation
-1️⃣ Clone the repository
-git clone <your-repo-link>
-cd keyword-extraction-system
-
-2️⃣ Install dependencies
-
-(From requirements.txt)
-
+Technology	Purpose
+Python	Core Programming Language
+Streamlit	Web Interface
+Summa NLP	Keyword Extraction & Summarization
+WordCloud	Visualization
+Matplotlib	Plot Rendering
+📂 Project Structure
+GenAI-main/
+│
+├── app.py                # Main Streamlit Application
+├── requirements.txt      # Required Libraries
+├── README.md             # Project Documentation
+├── Purpose.txt           # Viva/Project Notes
+├── Group13.pdf           # Project Report
+└── GENAIPPT_Group13.pptx # Project Presentation
+⚙️ Installation
+Step 1: Clone Repository
+git clone https://github.com/your-username/researchers-assistant.git
+cd researchers-assistant
+Step 2: Install Dependencies
 pip install -r requirements.txt
+▶️ Run the Application
+python -m streamlit run app.py
 
-▶️ Running the Application
-
-Run the Streamlit app using:
-
-streamlit run app.py
-
-
-The application will open in your default browser:
+Application opens at:
 
 http://localhost:8501
-
-📁 Project Structure
-├── app.py                # Main Streamlit application
-├── requirements.txt      # Required packages
-├── README.md             # Project documentation
-
-🧠 How It Works (Core Logic)
-extract_keywords(text)
-
-Uses summa.keywords()
-
-Returns ranked keywords
-
-Handles short or empty text gracefully
-
-generate_summary(text)
-
-Uses summa.summarizer.summarize()
-
-Extracts key sentences
-
+🧠 Working Principle
+Keyword Extraction
+keywords.keywords(text)
+Analyzes sentence relationships.
+Ranks important words using TextRank.
+Returns top keywords.
+Text Summarization
+summarizer.summarize(text)
+Identifies important sentences.
+Generates an extractive summary.
 Word Cloud
-
-Created using WordCloud()
-
-Rendered via Matplotlib in Streamlit
-
-🎯 Use Cases
-
-Journalists analyzing long investigation reports
-
-Researchers summarizing literature papers
-
-Business analysts extracting insights from corporate documents
-
-Students summarizing study materials
-
-🌱 Future Enhancements
-
-PDF / DOCX upload support
-
-Multi-language keyword extraction
-
-BERT / Transformer-based summarization
-
+WordCloud().generate(text)
+Counts word frequencies.
+Produces a visual representation of prominent terms.
+🎯 Applications
+📚 Education
+Summarize study materials
+Extract important concepts
+🔬 Research
+Analyze research papers
+Identify major topics
+📰 Journalism
+Summarize reports and articles
+📊 Business Analytics
+Extract insights from documents
+Generate executive summaries
+✍️ Content Creation
+Understand long-form content quickly
+📸 Sample Output
+Keywords
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Neural Networks
+Data Analytics
+Summary
+Artificial Intelligence is transforming industries by enabling machines to perform tasks that normally require human intelligence.
+Visualization
+Word Cloud displaying frequently occurring terms.
+🌟 Future Enhancements
+PDF Upload Support
+DOCX File Support
+Multi-language Summarization
+Transformer/BERT-based Summaries
 Named Entity Recognition (NER)
-
-Topic Modeling (LDA / BERTopic)
-
-API deployment using FastAPI
-
-🧑‍💻 Team Members
-
+Topic Modeling (LDA/BERTopic)
+FastAPI Deployment
+User Authentication System
+Cloud Deployment
+👨‍💻 Team Members
 M. Kalyani
-
 B. Jahnavi
-
 B. Ishwarya
-
 D. Turvi
-
 S. L. S. Sanjana
+📈 Project Highlights
+
+✅ User-Friendly Interface
+✅ AI-Powered NLP Processing
+✅ Automatic Keyword Extraction
+✅ Intelligent Text Summarization
+✅ Visual Word Cloud Analytics
+✅ Downloadable Results
+✅ Lightweight and Fast
 
 📌 Conclusion
 
-The Keyword Extraction System is a powerful, lightweight NLP tool that helps users quickly analyze large text documents. With automated keyword extraction, summarization, and visualization, the application enhances productivity and supports informed decision-making across multiple domains.
+Researcher's Assistant simplifies document analysis by combining keyword extraction, text summarization, and visual analytics into a single platform. The system helps users save time, improve productivity, and quickly understand large volumes of textual information using AI-powered Natural Language Processing techniques.
