@@ -7,6 +7,12 @@ The application is built using Python, Streamlit, and Natural Language Processin
 
 This tool is especially useful for researchers, students, journalists, content writers, and business analysts who need to understand lengthy documents efficiently.
 
+
+
+https://github.com/user-attachments/assets/5e984208-6c95-4a4f-a54a-5925f184d3b6
+
+
+
 🚀 Features
 🔑 Keyword Extraction
 Extracts important keywords and key phrases from text.
